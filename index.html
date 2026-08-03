@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SWAPPL — Your Vision. Our Expertise. Together We Build What's Next.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><span class="brand-mark"></span>SWAPPL</a>
+    <div class="nav-links">
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#industries">Industries</a>
+      <a href="#contact" class="nav-cta">Start Your Journey</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#process">Process</a>
+  <a href="#work">Work</a>
+  <a href="#industries">Industries</a>
+  <a href="#partnership">Partnership</a>
+  <a href="#contact" class="nav-cta">Start Your Journey</a>
+</div>
+
+<!-- 1. HERO -->
+<header class="hero" id="top">
+  <canvas class="hero-canvas" id="heroCanvas"></canvas>
+  <div class="hero-core"></div>
+  <div class="hero-glow"></div>
+  <div class="wrap">
+    <span class="eyebrow mono">A technology partner, not a vendor</span>
+    <h1 class="reveal in-view">Your Vision. <span class="grad-text">Our Expertise.</span><br>Together We Build What's Next.</h1>
+    <p class="lede reveal in-view reveal-1">From product engineering and workflow automation to dedicated development teams, we collaborate with businesses to transform ideas into scalable digital solutions.</p>
+    <div class="hero-actions reveal in-view reveal-2">
+      <a href="#contact" class="btn btn-primary">Start Your Journey
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#work" class="btn btn-ghost">See Our Work
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+    <div class="hero-stats reveal in-view reveal-3">
+      <div class="hstat"><b>60+</b><span>Products shipped together</span></div>
+      <div class="hstat"><b>10</b><span>Industries served</span></div>
+      <div class="hstat"><b>24</b><span>Dedicated engineers on call</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- 2. IDEA -->
+<section class="idea">
+  <div class="wrap">
+    <div class="idea-grid">
+      <div class="idea-art reveal">
+        <svg viewBox="0 0 300 300" fill="none">
+          <circle cx="150" cy="150" r="120" stroke="rgba(248,250,252,0.08)" stroke-dasharray="4 6"/>
+          <circle cx="150" cy="118" r="46" stroke="#3b82f6" stroke-width="1.6"/>
+          <path d="M126 158c0 14 10 22 24 22s24-8 24-22" stroke="#8b5cf6" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M140 200h20M136 210h28" stroke="#06b6d4" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M150 72v14M195 118h-14M105 118h14M180 87l-10 10M120 87l10 10" stroke="#06b6d4" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="150" cy="118" r="6" fill="#8b5cf6"/>
+          <circle cx="70" cy="70" r="3" fill="#3b82f6"/>
+          <circle cx="230" cy="90" r="3" fill="#06b6d4"/>
+          <circle cx="240" cy="220" r="3" fill="#8b5cf6"/>
+          <circle cx="60" cy="220" r="3" fill="#3b82f6"/>
+        </svg>
+      </div>
+      <div class="idea-copy reveal reveal-1">
+        <span class="tag mono">Where It Begins</span>
+        <h2>Every great product starts with an idea</h2>
+        <p>Every business begins with a vision. Sometimes it's a startup idea. Sometimes it's an outdated process waiting to be modernized. Sometimes it's a growing team that just needs the right technical talent.</p>
+        <p><strong>Whatever stage you're in, we become your technology partner — not just another vendor.</strong></p>
+        <a href="#contact" class="idea-link">Tell us your idea
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ROADMAP -->
+<section class="roadmap-section" id="roadmap">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">How We Work</span>
+      <h2 class="reveal reveal-1">We join your journey, wherever it starts</h2>
+      <p class="reveal reveal-2">Hover or tap a milestone to see what happens at that stage.</p>
+    </div>
+    <div class="roadmap reveal reveal-3" id="roadmapList">
+      <div class="rstep active" data-r="0">
+        <span class="rstep-dot"></span>
+        <span class="rstep-num mono">01</span>
+        <h3>Discovery</h3>
+        <p class="rstep-desc">Understanding your business, users, and the problem worth solving.</p>
+      </div>
+      <div class="rstep" data-r="1">
+        <span class="rstep-dot"></span>
+        <span class="rstep-num mono">02</span>
+        <h3>Planning</h3>
+        <p class="rstep-desc">Turning ambition into a scoped, achievable roadmap.</p>
+      </div>
+      <div class="rstep" data-r="2">
+        <span class="rstep-dot"></span>
+        <span class="rstep-num mono">03</span>
+        <h3>Design</h3>
+        <p class="rstep-desc">Interfaces shaped around how your users actually work.</p>
+      </div>
+      <div class="rstep" data-r="3">
+        <span class="rstep-dot"></span>
+        <span class="rstep-num mono">04</span>
+        <h3>Development</h3>
+        <p class="rstep-desc">Clean, tested code shipped in the open, sprint by sprint.</p>
+      </div>
+      <div class="rstep" data-r="4">
+        <span class="rstep-dot"></span>
+        <span class="rstep-num mono">05</span>
+        <h3>Deployment</h3>
+        <p class="rstep-desc">A careful, monitored launch — no surprises on day one.</p>
+      </div>
+      <div class="rstep" data-r="5">
+        <span class="rstep-dot"></span>
+        <span class="rstep-num mono">06</span>
+        <h3>Growth</h3>
+        <p class="rstep-desc">Continuous iteration as real usage shapes what's next.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. THREE PILLARS -->
+<section class="pillars3-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">What We Do</span>
+      <h2 class="reveal reveal-1">Three ways we create value</h2>
+    </div>
+    <div class="pillars3">
+      <div class="pcard glass reveal">
+        <div class="pcard-icon pi-build"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 9v11"/></svg></div>
+        <h3>Build</h3>
+        <p>From first blueprint to finished interface, we design and engineer digital products end to end.</p>
+        <div class="ptags"><span>Websites</span><span>Mobile Apps</span><span>SaaS</span><span>Enterprise Platforms</span><span>AI Products</span></div>
+      </div>
+      <div class="pcard glass reveal reveal-1">
+        <div class="pcard-icon pi-automate"><svg class="gear-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M4.2 7.8l2.1 1.2M17.7 15l2.1 1.2M4.2 16.2l2.1-1.2M17.7 9l2.1-1.2"/></svg></div>
+        <h3>Automate</h3>
+        <p>We turn manual, repetitive work into automated pipelines that run quietly in the background.</p>
+        <div class="ptags"><span>CRM</span><span>HRMS</span><span>ERP</span><span>AI Automation</span><span>Workflow Automation</span><span>API Integrations</span></div>
+      </div>
+      <div class="pcard glass reveal reveal-2">
+        <div class="pcard-icon pi-extend"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5"/></svg></div>
+        <h3>Extend</h3>
+        <p>Scale your engineering capacity with dedicated talent, without expanding your payroll permanently.</p>
+        <div class="ptags"><span>Developers</span><span>Designers</span><span>QA</span><span>DevOps</span><span>Project Managers</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PARTNERSHIP MERGE -->
+<section class="merge-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">What Partnership Means</span>
+      <h2 class="reveal reveal-1">Two paths, one product</h2>
+    </div>
+    <div class="merge glass reveal reveal-2">
+      <div class="merge-col client">
+        <h4 class="mono">Client Brings</h4>
+        <ul>
+          <li>Vision</li>
+          <li>Industry knowledge</li>
+          <li>Goals</li>
+          <li>Business challenges</li>
+        </ul>
+      </div>
+      <div class="merge-center">
+        <div class="merge-node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8v8l9 5 9-5V8l-9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div>
+        <span>A Successful Digital Product</span>
+      </div>
+      <div class="merge-col us">
+        <h4 class="mono">We Bring</h4>
+        <ul>
+          <li>Technology</li>
+          <li>Design</li>
+          <li>Architecture</li>
+          <li>Resources &amp; Execution</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PROCESS (thread) -->
+<section class="process-section" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">Our Process</span>
+      <h2 class="reveal reveal-1">How an idea becomes a shipped product</h2>
+      <p class="reveal reveal-2">The same thread runs through every stage — the same team, the same context, from first conversation to ongoing support.</p>
+    </div>
+
+    <div class="thread-wrap">
+      <div class="thread-track">
+        <div class="thread-base"></div>
+        <div class="thread-fill" id="threadFill"></div>
+        <div class="thread-node" data-node="0"></div>
+        <div class="thread-node" data-node="1"></div>
+        <div class="thread-node" data-node="2"></div>
+        <div class="thread-node" data-node="3"></div>
+        <div class="thread-node" data-node="4"></div>
+        <div class="thread-node" data-node="5"></div>
+        <div class="thread-node" data-node="6"></div>
+      </div>
+
+      <div class="stages">
+        <div class="stage" data-stage="0">
+          <div class="stage-card glass">
+            <span class="stage-num mono">Stage 01 — Discover</span>
+            <div class="stage-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+            <h3>We start with conversations</h3>
+            <p>Not assumptions — understanding what success actually looks like for you.</p>
+          </div>
+        </div>
+        <div class="stage" data-stage="1">
+          <div class="stage-card glass">
+            <span class="stage-num mono">Stage 02 — Research</span>
+            <div class="stage-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg></div>
+            <h3>We map the landscape</h3>
+            <p>Competitive context, technical feasibility, and user needs — mapped before we design a single screen.</p>
+          </div>
+        </div>
+        <div class="stage" data-stage="2">
+          <div class="stage-card glass">
+            <span class="stage-num mono">Stage 03 — Prototype</span>
+            <div class="stage-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="11" height="11" rx="2"/><rect x="9" y="9" width="11" height="11" rx="2"/></svg></div>
+            <h3>You react to the real thing</h3>
+            <p>Clickable prototypes let you respond early, while changes are still cheap to make.</p>
+          </div>
+        </div>
+        <div class="stage" data-stage="3">
+          <div class="stage-card glass">
+            <span class="stage-num mono">Stage 04 — Develop</span>
+            <div class="stage-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4M15 8l4 4-4 4"/></svg></div>
+            <h3>We build in the open</h3>
+            <p>Sprint-based builds in shared repos — you see progress every week, not just at the end.</p>
+          </div>
+        </div>
+        <div class="stage" data-stage="4">
+          <div class="stage-card glass">
+            <span class="stage-num mono">Stage 05 — Test</span>
+            <div class="stage-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12.5 11 15l4-5"/><circle cx="12" cy="12" r="9"/></svg></div>
+            <h3>We test under real conditions</h3>
+            <p>Automated and manual QA across devices, edge cases, and real-world usage.</p>
+          </div>
+        </div>
+        <div class="stage" data-stage="5">
+          <div class="stage-card glass">
+            <span class="stage-num mono">Stage 06 — Deploy</span>
+            <div class="stage-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c2 2.5 3 5.5 3 8.5 0 2-1 3.5-3 5-2-1.5-3-3-3-5C9 7.5 10 4.5 12 2Z"/><path d="M9 15.5 6 19l1 3 3-1M15 15.5 18 19l-1 3-3-1"/></svg></div>
+            <h3>We ship, carefully</h3>
+            <p>Monitored releases with rollback plans, so launch day feels routine.</p>
+          </div>
+        </div>
+        <div class="stage" data-stage="6">
+          <div class="stage-card glass">
+            <span class="stage-num mono">Stage 07 — Support</span>
+            <div class="stage-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 9 11 13 15 21 7"/><path d="M15 7h6v6"/></svg></div>
+            <h3>We stay in the build</h3>
+            <p>We stay on to fix, refine, and extend — the relationship doesn't end at go-live.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. CASE STUDIES -->
+<section class="cases" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">Proof, Not Promises</span>
+      <h2 class="reveal reveal-1">Products we've built</h2>
+    </div>
+    <div class="case-grid">
+      <div class="case-card glass reveal">
+        <span class="case-tag">Healthcare</span>
+        <h3>Healthcare CRM</h3>
+        <div class="case-row"><span>Problem</span><p>Manual appointment scheduling created long patient wait times.</p></div>
+        <div class="case-row"><span>Technology</span><p>React · Node.js · PostgreSQL</p></div>
+        <div class="case-impact">70% faster appointment processing</div>
+      </div>
+      <div class="case-card glass reveal reveal-1">
+        <span class="case-tag">Manufacturing</span>
+        <h3>Manufacturing Dashboard</h3>
+        <div class="case-row"><span>Problem</span><p>No real-time visibility into production lines.</p></div>
+        <div class="case-tech">Vue · Python · Kafka</div>
+        <div class="case-impact">Live monitoring across 12 lines</div>
+      </div>
+      <div class="case-card glass reveal reveal-2">
+        <span class="case-tag">Human Resources</span>
+        <h3>HR Platform</h3>
+        <div class="case-row"><span>Problem</span><p>Attendance and payroll tracked by hand.</p></div>
+        <div class="case-tech">React · Django · AWS</div>
+        <div class="case-impact">Payroll cycle: 5 days → same-day</div>
+      </div>
+      <div class="case-card glass reveal reveal-3">
+        <span class="case-tag">Education</span>
+        <h3>Education Platform</h3>
+        <div class="case-row"><span>Problem</span><p>Student records scattered across spreadsheets.</p></div>
+        <div class="case-tech">Next.js · GraphQL · MySQL</div>
+        <div class="case-impact">12,000 students migrated to one system</div>
+      </div>
+      <div class="case-card glass reveal reveal-4">
+        <span class="case-tag">Real Estate</span>
+        <h3>Property Management</h3>
+        <div class="case-row"><span>Problem</span><p>Sales workflow relied on email and paper trails.</p></div>
+        <div class="case-tech">React · Node.js · Stripe</div>
+        <div class="case-impact">Full sales cycle automated end to end</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. INDUSTRIES -->
+<section class="orbit-section" id="industries">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">Where We Work</span>
+      <h2 class="reveal reveal-1">We build across industries</h2>
+      <p class="reveal reveal-2">Hover a segment for a quick look at the kind of work we do there.</p>
+    </div>
+    <div class="orbit-scroll reveal reveal-3">
+      <div class="orbit" id="orbitIndustries">
+        <div class="orbit-ring"></div>
+        <div class="orbit-center glass">We Build Across Industries</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. WHY CLIENTS -->
+<section class="chain-section" id="partnership">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">Why Clients Work With Us</span>
+      <h2 class="reveal reveal-1">Six reasons partnerships last</h2>
+    </div>
+    <div class="chain">
+      <div class="clink reveal"><h3>Technical Excellence</h3><p>Engineering standards that hold up under real-world load.</p></div>
+      <div class="clink reveal reveal-1"><h3>Business Understanding</h3><p>We learn your business model, not just your tech stack.</p></div>
+      <div class="clink reveal reveal-2"><h3>Transparent Communication</h3><p>Regular updates, honest timelines, no black boxes.</p></div>
+      <div class="clink reveal reveal-3"><h3>Long-Term Support</h3><p>We're still here after launch — not just for the handoff.</p></div>
+      <div class="clink reveal reveal-4"><h3>Scalable Architecture</h3><p>Built for where you're headed, not just where you are.</p></div>
+      <div class="clink reveal reveal-5"><h3>Dedicated Teams</h3><p>The same people, sprint after sprint, who know your product cold.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. TESTIMONIALS -->
+<section class="testi-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">What Partners Say</span>
+      <h2 class="reveal reveal-1">Measured in outcomes, not adjectives</h2>
+    </div>
+    <div class="testi-rotator glass reveal reveal-2" id="testiRotator">
+      <div class="testi-card active" data-t="0">
+        <div class="testi-badge">HC</div>
+        <p class="quote">They didn't just execute our roadmap — they challenged it, and the product is sharper for it.</p>
+        <div class="testi-attr">Founder, Healthcare Startup</div>
+        <span class="testi-metric">70% faster scheduling</span>
+      </div>
+      <div class="testi-card" data-t="1">
+        <div class="testi-badge">MF</div>
+        <p class="quote">Our engineering velocity doubled within the first quarter of working with their embedded team.</p>
+        <div class="testi-attr">VP Engineering, Manufacturing Co.</div>
+        <span class="testi-metric">2x sprint velocity</span>
+      </div>
+      <div class="testi-card" data-t="2">
+        <div class="testi-badge">ED</div>
+        <p class="quote">It finally felt like an extension of our own team, not an agency we were managing.</p>
+        <div class="testi-attr">COO, Education Platform</div>
+        <span class="testi-metric">12,000 students onboarded</span>
+      </div>
+    </div>
+    <div class="testi-dots" id="testiDots"></div>
+  </div>
+</section>
+
+<!-- 11. TECH ECOSYSTEM -->
+<section class="orbit-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">Under The Hood</span>
+      <h2 class="reveal reveal-1">A stack chosen for your product, not our habits</h2>
+    </div>
+    <div class="orbit-scroll reveal reveal-2">
+      <div class="orbit" id="orbitTech" style="max-width:520px;">
+        <div class="orbit-ring"></div>
+        <div class="orbit-center glass" style="width:130px;height:130px;">Your Product</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. PARTNERSHIP CONTINUES -->
+<section class="continuum-section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag mono reveal">Beyond Launch</span>
+      <h2 class="reveal reveal-1">Delivery is only the beginning</h2>
+    </div>
+  </div>
+  <div class="ticker-mask reveal reveal-2">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+</section>
+
+<!-- 13. FINAL CTA -->
+<section class="cta" id="contact">
+  <div class="cta-bg"></div>
+  <div class="wrap">
+    <div class="cta-inner">
+      <span class="eyebrow mono reveal">Let's Talk</span>
+      <h2 class="reveal reveal-1">Ready to Build Something Meaningful?</h2>
+      <p class="lede reveal reveal-2">Whether you're launching a new product, automating business operations, or expanding your engineering team, let's create the next chapter together.</p>
+      <div class="cta-actions reveal reveal-3">
+        <a href="#ctaForm" class="btn btn-primary">Let's Build Together
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="mailto:hello@SWAPPL.studio" class="btn btn-ghost">Schedule a Consultation</a>
+      </div>
+
+      <form class="cta-form glass reveal reveal-4" id="ctaForm">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" type="text" placeholder="Jordan Lee" required>
+        </div>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input id="email" type="email" placeholder="jordan@company.com" required>
+        </div>
+        <div class="field">
+          <label for="message">What are you building?</label>
+          <textarea id="message" rows="3" placeholder="A quick sketch of the idea is plenty to start."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send it over
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <div class="form-success">Got it — we'll reply within one business day.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-about">
+        <a href="#top" class="brand"><span class="brand-mark"></span>SWAPPL</a>
+        <p>A technology partnership studio. We build digital products, automate workflows, and extend engineering teams for businesses ready to move faster.</p>
+        <div class="foot-social">
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <span class="mono">Studio</span>
+          <a href="#process">Process</a>
+          <a href="#work">Work</a>
+          <a href="#industries">Industries</a>
+        </div>
+        <div class="foot-col">
+          <span class="mono">Contact</span>
+          <p>hello@SWAPPL.studio</p>
+          <p>+1 (555) 010-0192</p>
+        </div>
+        <div class="foot-news">
+          <span class="mono">Stay In The Loop</span>
+          <p style="font-size:14px;color:var(--mist);margin-top:0;">Occasional notes on what we're building.</p>
+          <form id="newsForm">
+            <input type="email" placeholder="you@company.com" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SWAPPL. Built in partnership.</span>
+      <div class="legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
