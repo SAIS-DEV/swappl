@@ -238,8 +238,7 @@
   }, { threshold: 0.5 });
   document.querySelectorAll('.clink').forEach(function(el){ chainObserver.observe(el); });
 
-  /* forms (demo) */
-  document.getElementById('ctaForm').addEventListener('submit', function(e){ e.preventDefault(); this.classList.add('sent'); });
+  /* forms (contact form handled in contact.js) */
   document.getElementById('newsForm').addEventListener('submit', function(e){
     e.preventDefault();
     var btn = this.querySelector('button');

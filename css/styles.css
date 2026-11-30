@@ -300,7 +300,9 @@
   .field{ display:flex; flex-direction:column; gap:6px; }
   .cta-form .btn-primary{ margin-top:8px; justify-content:center; }
   .form-success{ display:none; text-align:center; padding:20px 0; color:var(--cyan); font-family:'Space Grotesk',sans-serif; font-weight:600; }
-  .cta-form.sent .field, .cta-form.sent button{ display:none; }
+  .form-error{ display:none; text-align:center; font-size:13.5px; color:#f87171; }
+  .cta-form button[disabled]{ opacity:.7; cursor:wait; }
+  .cta-form.sent .field, .cta-form.sent button, .cta-form.sent .form-error{ display:none; }
   .cta-form.sent .form-success{ display:block; }
 
   /* ---- footer ---- */
