@@ -1,11 +1,3 @@
-/*
- * Contact form -> email
- *
- * Uses Web3Forms (https://web3forms.com) to deliver submissions to your inbox
- * without a backend.
- *   1. Go to https://web3forms.com, enter the email that should receive messages.
- *   2. Paste the access key you receive below.
- */
 (function(){
   var ACCESS_KEY = 'dc82342d-2ff3-4103-89d3-1942f04e4b16';
   var ENDPOINT = 'https://api.web3forms.com/submit';

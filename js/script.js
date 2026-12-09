@@ -8,17 +8,8 @@
   window.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
 
-  /* cursor glow */
-  if(canHover && !reduceMotion){
-    var glow = document.getElementById('cursorGlow');
-    document.body.classList.add('has-hover');
-    window.addEventListener('mousemove', function(e){
-      glow.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px) translate(-50%,-50%)';
-    }, {passive:true});
-  }
-
   /* generic reveal on scroll */
-  var revealEls = document.querySelectorAll('.reveal');
+  var revealEls = document.querySelectorAll('.reveal, .stagger');
   var revealObserver = new IntersectionObserver(function(entries){
     entries.forEach(function(entry){
       if(entry.isIntersecting){ entry.target.classList.add('in-view'); revealObserver.unobserve(entry.target); }
@@ -79,58 +70,6 @@
   }, { threshold: 0.4 });
   stages.forEach(function(s){ stageObserver.observe(s); });
 
-  /* case card tilt */
-  if(canHover && !reduceMotion){
-    document.querySelectorAll('.case-card').forEach(function(card){
-      card.addEventListener('mousemove', function(e){
-        var r = card.getBoundingClientRect();
-        var x = (e.clientX - r.left) / r.width - 0.5;
-        var y = (e.clientY - r.top) / r.height - 0.5;
-        card.style.transform = 'perspective(800px) rotateY(' + (x*5) + 'deg) rotateX(' + (-y*5) + 'deg) translateY(-4px)';
-      });
-      card.addEventListener('mouseleave', function(){ card.style.transform = 'perspective(800px) rotateY(0) rotateX(0) translateY(0)'; });
-    });
-  }
-
-  /* orbit builder (radial nodes) */
-  function buildOrbit(containerId, items, radius){
-    var container = document.getElementById(containerId);
-    if(!container) return;
-    items.forEach(function(item, i){
-      var angle = (i / items.length) * Math.PI * 2 - Math.PI/2;
-      var x = 50 + radius * Math.cos(angle);
-      var y = 50 + radius * Math.sin(angle);
-      var node = document.createElement('div');
-      node.className = 'onode glass';
-      node.style.left = x + '%';
-      node.style.top = y + '%';
-      node.innerHTML = item.label + '<span class="onode-tip">' + item.tip + '</span>';
-      container.appendChild(node);
-    });
-  }
-  buildOrbit('orbitIndustries', [
-    {label:'Healthcare', tip:'Patient records, scheduling, telehealth'},
-    {label:'Retail', tip:'Inventory, POS, personalization'},
-    {label:'Education', tip:'LMS, student records, admissions'},
-    {label:'Construction', tip:'Project tracking, resource planning'},
-    {label:'Manufacturing', tip:'Production monitoring, IoT dashboards'},
-    {label:'Finance', tip:'Reporting, compliance, treasury tools'},
-    {label:'Government', tip:'Citizen services, internal systems'},
-    {label:'Startups', tip:'MVPs built to prove the model fast'},
-    {label:'Logistics', tip:'Routing, fleet, warehouse systems'},
-    {label:'Hospitality', tip:'Booking, guest experience, operations'}
-  ], 40);
-  buildOrbit('orbitTech', [
-    {label:'Frontend', tip:'React, Vue, Next.js'},
-    {label:'Backend', tip:'Node, Django, Go'},
-    {label:'Cloud', tip:'AWS, GCP, Azure'},
-    {label:'Databases', tip:'PostgreSQL, MongoDB, Redis'},
-    {label:'AI', tip:'LLM integration, ML pipelines'},
-    {label:'Mobile', tip:'React Native, Swift, Kotlin'},
-    {label:'DevOps', tip:'CI/CD, containers, monitoring'},
-    {label:'Automation', tip:'Workflow engines, integrations'}
-  ], 40);
-
   /* testimonial rotator */
   var testiCards = Array.prototype.slice.call(document.querySelectorAll('.testi-card'));
   var dotsWrap = document.getElementById('testiDots');
@@ -164,49 +103,6 @@
     });
   }
   track.innerHTML = html;
-
-  /* hero canvas particle network */
-  var canvas = document.getElementById('heroCanvas');
-  var ctx = canvas.getContext('2d');
-  var particles = [];
-  var animId;
-  function sizeCanvas(){ var hero = document.querySelector('.hero'); canvas.width = hero.offsetWidth; canvas.height = hero.offsetHeight; }
-  function initParticles(){
-    particles = [];
-    var count = Math.min(46, Math.floor(canvas.width / 30));
-    for(var i=0;i<count;i++){
-      particles.push({ x: Math.random()*canvas.width, y: Math.random()*canvas.height, vx: (Math.random()-0.5)*0.25, vy: (Math.random()-0.5)*0.25, r: Math.random()*1.6+0.6 });
-    }
-  }
-  function drawFrame(){
-    ctx.clearRect(0,0,canvas.width,canvas.height);
-    for(var i=0;i<particles.length;i++){
-      var p = particles[i]; p.x += p.vx; p.y += p.vy;
-      if(p.x<0||p.x>canvas.width) p.vx*=-1;
-      if(p.y<0||p.y>canvas.height) p.vy*=-1;
-    }
-    for(var i=0;i<particles.length;i++){
-      for(var j=i+1;j<particles.length;j++){
-        var a = particles[i], b = particles[j];
-        var dx = a.x-b.x, dy = a.y-b.y;
-        var dist = Math.sqrt(dx*dx+dy*dy);
-        if(dist < 130){
-          ctx.strokeStyle = 'rgba(59,130,246,' + (0.15 * (1-dist/130)) + ')';
-          ctx.lineWidth = 1;
-          ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
-        }
-      }
-    }
-    for(var i=0;i<particles.length;i++){
-      var p = particles[i];
-      ctx.fillStyle = 'rgba(6,182,212,0.6)';
-      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fill();
-    }
-    animId = requestAnimationFrame(drawFrame);
-  }
-  sizeCanvas(); initParticles();
-  if(!reduceMotion){ drawFrame(); } else { drawFrame(); cancelAnimationFrame(animId); }
-  window.addEventListener('resize', debounce(function(){ sizeCanvas(); initParticles(); }, 200));
 
   /* count-up */
   function animateCount(el){

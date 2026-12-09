@@ -6,14 +6,13 @@
 <title>SWAPPL — Your Vision. Our Expertise. Together We Build What's Next.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
 
 <div class="grain"></div>
-<div class="cursor-glow" id="cursorGlow"></div>
 
 <nav id="nav">
   <div class="wrap">
@@ -37,9 +36,6 @@
 
 <!-- 1. HERO -->
 <header class="hero" id="top">
-  <canvas class="hero-canvas" id="heroCanvas"></canvas>
-  <div class="hero-core"></div>
-  <div class="hero-glow"></div>
   <div class="wrap">
     <span class="eyebrow mono">A technology partner, not a vendor</span>
     <h1 class="reveal in-view">Your Vision. <span class="grad-text">Our Expertise.</span><br>Together We Build What's Next.</h1>
@@ -54,7 +50,7 @@
     </div>
     <div class="hero-stats reveal in-view reveal-3">
       <div class="hstat"><b>6</b><span>Products shipped together</span></div>
-      <div class="hstat"><b>7</b><span>Industries served</span></div>
+      <div class="hstat"><b>8</b><span>Industries served</span></div>
       <div class="hstat"><b>15</b><span>Dedicated engineers on call</span></div>
     </div>
   </div>
@@ -65,17 +61,14 @@
   <div class="wrap">
     <div class="idea-grid">
       <div class="idea-art reveal">
-        <svg viewBox="0 0 300 300" fill="none">
-          <circle cx="150" cy="150" r="120" stroke="rgba(248,250,252,0.08)" stroke-dasharray="4 6"/>
-          <circle cx="150" cy="118" r="46" stroke="#3b82f6" stroke-width="1.6"/>
-          <path d="M126 158c0 14 10 22 24 22s24-8 24-22" stroke="#8b5cf6" stroke-width="1.6" stroke-linecap="round"/>
-          <path d="M140 200h20M136 210h28" stroke="#06b6d4" stroke-width="1.6" stroke-linecap="round"/>
-          <path d="M150 72v14M195 118h-14M105 118h14M180 87l-10 10M120 87l10 10" stroke="#06b6d4" stroke-width="1.6" stroke-linecap="round"/>
-          <circle cx="150" cy="118" r="6" fill="#8b5cf6"/>
-          <circle cx="70" cy="70" r="3" fill="#3b82f6"/>
-          <circle cx="230" cy="90" r="3" fill="#06b6d4"/>
-          <circle cx="240" cy="220" r="3" fill="#8b5cf6"/>
-          <circle cx="60" cy="220" r="3" fill="#3b82f6"/>
+        <svg viewBox="0 0 300 300" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M150 80c26 1 45 20 44 44-1 16-9 27-19 36-6 6-8 11-8 19h-34c0-8-2-13-8-19-10-9-19-20-19-37 1-24 19-43 44-43Z" fill="#E8EFFF" stroke="#172B4D" stroke-width="2.2"/>
+          <path d="M134 190h32M137 202h26M143 213h14" stroke="#172B4D" stroke-width="2.2"/>
+          <path d="M141 156c-2-14 4-24 9-24s11 10 9 24" stroke="#356AE6" stroke-width="2.2"/>
+          <path d="M150 46v14M210 72l-10 10M90 72l10 10M232 124h-14M68 124h14" stroke="#356AE6" stroke-width="2.4"/>
+          <path d="M62 226c8-6 14 4 22-2M214 232c8-6 14 4 22-2" stroke="#356AE6" stroke-width="2" opacity=".6"/>
+          <circle cx="226" cy="180" r="5" fill="#356AE6" stroke="#172B4D" stroke-width="1.6"/>
+          <circle cx="78" cy="170" r="4" fill="#FFFFFF" stroke="#172B4D" stroke-width="1.6"/>
         </svg>
       </div>
       <div class="idea-copy reveal reveal-1">
@@ -331,23 +324,34 @@
         <div class="case-tech">React · Node.js · Stripe</div>
         <div class="case-impact">Full sales cycle automated end to end</div>
       </div>
+      <div class="case-card glass reveal reveal-5">
+        <span class="case-tag">Customer Support</span>
+        <h3>AI Chatbot</h3>
+        <div class="case-row"><span>Problem</span><p>Support teams overwhelmed by repetitive customer queries around the clock.</p></div>
+        <div class="case-tech">Python · LLM APIs · React · Node.js</div>
+        <div class="case-impact">24/7 instant answers · 60% fewer support tickets</div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- 8. INDUSTRIES -->
-<section class="orbit-section" id="industries">
+<section class="industry-section" id="industries">
   <div class="wrap">
     <div class="section-head">
       <span class="tag mono reveal">Where We Work</span>
       <h2 class="reveal reveal-1">We build across industries</h2>
       <p class="reveal reveal-2">Hover a segment for a quick look at the kind of work we do there.</p>
     </div>
-    <div class="orbit-scroll reveal reveal-3">
-      <div class="orbit" id="orbitIndustries">
-        <div class="orbit-ring"></div>
-        <div class="orbit-center glass">We Build Across Industries</div>
-      </div>
+    <div class="ind-grid stagger">
+      <div class="ind-tile glass" style="--i:0"><h3>Healthcare</h3><p>Patient records, scheduling, telehealth</p></div>
+      <div class="ind-tile glass" style="--i:1"><h3>Retail</h3><p>Inventory, POS, personalization</p></div>
+      <div class="ind-tile glass" style="--i:2"><h3>Education</h3><p>LMS, student records, admissions</p></div>
+      <div class="ind-tile glass" style="--i:3"><h3>Construction</h3><p>Project tracking, resource planning</p></div>
+      <div class="ind-tile glass" style="--i:4"><h3>Manufacturing</h3><p>Production monitoring, IoT dashboards</p></div>
+      <div class="ind-tile glass" style="--i:5"><h3>Startups</h3><p>MVPs built to prove the model fast</p></div>
+      <div class="ind-tile glass" style="--i:6"><h3>Logistics</h3><p>Routing, fleet, warehouse systems</p></div>
+      <div class="ind-tile glass" style="--i:7"><h3>Real Estate</h3><p>Booking, guest experience, operations</p></div>
     </div>
   </div>
 </section>
@@ -402,16 +406,28 @@
 </section>
 
 <!-- 11. TECH ECOSYSTEM -->
-<section class="orbit-section">
+<section class="stack-section" id="stack">
   <div class="wrap">
-    <div class="section-head">
-      <span class="tag mono reveal">Under The Hood</span>
-      <h2 class="reveal reveal-1">A stack chosen for your product, not our habits</h2>
-    </div>
-    <div class="orbit-scroll reveal reveal-2">
-      <div class="orbit" id="orbitTech" style="max-width:520px;">
-        <div class="orbit-ring"></div>
-        <div class="orbit-center glass" style="width:130px;height:130px;">Your Product</div>
+    <div class="stack-grid">
+      <div class="stack-intro">
+        <div class="section-head left">
+          <span class="tag mono reveal">Under The Hood</span>
+          <h2 class="reveal reveal-1">A stack chosen for your product, not our habits</h2>
+        </div>
+        <div class="stack-product reveal reveal-2">
+          <span class="stack-pulse" aria-hidden="true"></span>
+          <b>Your Product</b>
+        </div>
+      </div>
+      <div class="stack-list stagger">
+        <div class="stack-row glass" style="--i:0"><h3>Frontend</h3><div class="ptags"><span>React</span><span>Vue</span><span>Next.js</span></div></div>
+        <div class="stack-row glass" style="--i:1"><h3>Backend</h3><div class="ptags"><span>Node</span><span>Django</span><span>Go</span></div></div>
+        <div class="stack-row glass" style="--i:2"><h3>Cloud</h3><div class="ptags"><span>AWS</span><span>GCP</span><span>Azure</span></div></div>
+        <div class="stack-row glass" style="--i:3"><h3>Databases</h3><div class="ptags"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span></div></div>
+        <div class="stack-row glass" style="--i:4"><h3>AI</h3><div class="ptags"><span>LLM integration</span><span>ML pipelines</span></div></div>
+        <div class="stack-row glass" style="--i:5"><h3>Mobile</h3><div class="ptags"><span>React Native</span><span>Swift</span><span>Kotlin</span></div></div>
+        <div class="stack-row glass" style="--i:6"><h3>DevOps</h3><div class="ptags"><span>CI/CD</span><span>containers</span><span>monitoring</span></div></div>
+        <div class="stack-row glass" style="--i:7"><h3>Automation</h3><div class="ptags"><span>Workflow engines</span><span>integrations</span></div></div>
       </div>
     </div>
   </div>
@@ -432,7 +448,6 @@
 
 <!-- 13. FINAL CTA -->
 <section class="cta" id="contact">
-  <div class="cta-bg"></div>
   <div class="wrap">
     <div class="cta-inner">
       <span class="eyebrow mono reveal">Let's Talk</span>
