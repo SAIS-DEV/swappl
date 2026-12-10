@@ -336,22 +336,41 @@
 </section>
 
 <!-- 8. INDUSTRIES -->
-<section class="industry-section" id="industries">
+<section class="industry-section feature-band" id="industries">
   <div class="wrap">
     <div class="section-head">
       <span class="tag mono reveal">Where We Work</span>
       <h2 class="reveal reveal-1">We build across industries</h2>
-      <p class="reveal reveal-2">Hover a segment for a quick look at the kind of work we do there.</p>
+      <p class="reveal reveal-2">Tap an industry to see the kind of work we do there.</p>
     </div>
-    <div class="ind-grid stagger">
-      <div class="ind-tile glass" style="--i:0"><h3>Healthcare</h3><p>Patient records, scheduling, telehealth</p></div>
-      <div class="ind-tile glass" style="--i:1"><h3>Retail</h3><p>Inventory, POS, personalization</p></div>
-      <div class="ind-tile glass" style="--i:2"><h3>Education</h3><p>LMS, student records, admissions</p></div>
-      <div class="ind-tile glass" style="--i:3"><h3>Construction</h3><p>Project tracking, resource planning</p></div>
-      <div class="ind-tile glass" style="--i:4"><h3>Manufacturing</h3><p>Production monitoring, IoT dashboards</p></div>
-      <div class="ind-tile glass" style="--i:5"><h3>Startups</h3><p>MVPs built to prove the model fast</p></div>
-      <div class="ind-tile glass" style="--i:6"><h3>Logistics</h3><p>Routing, fleet, warehouse systems</p></div>
-      <div class="ind-tile glass" style="--i:7"><h3>Real Estate</h3><p>Booking, guest experience, operations</p></div>
+    <div class="ww-grid">
+      <div class="ww-visual reveal reveal-2" id="wwVisual">
+        <div class="ww-stage" id="wwStage">
+          <div class="ww-glow" aria-hidden="true"></div>
+          <svg class="ww-rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <ellipse cx="50" cy="50" rx="40" ry="21" transform="rotate(-12 50 50)" vector-effect="non-scaling-stroke"/>
+            <ellipse cx="50" cy="50" rx="42" ry="17" transform="rotate(-4 50 50)" vector-effect="non-scaling-stroke"/>
+            <ellipse cx="50" cy="50" rx="47" ry="12" transform="rotate(8 50 50)" vector-effect="non-scaling-stroke"/>
+            <ellipse class="ww-comet ww-comet-tail" pathLength="100" cx="50" cy="50" rx="40" ry="21" transform="rotate(-12 50 50)" vector-effect="non-scaling-stroke"/>
+            <ellipse class="ww-comet ww-comet-head" pathLength="100" cx="50" cy="50" rx="40" ry="21" transform="rotate(-12 50 50)" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <div class="ww-particles" id="wwParticles" aria-hidden="true"></div>
+          <span class="ww-core" aria-hidden="true"></span>
+          <canvas class="ww-globe" id="wwGlobe" aria-hidden="true"></canvas>
+          <div class="ww-nodes" id="wwNodes" role="tablist" aria-label="Industries on the orbit"></div>
+        </div>
+      </div>
+      <div class="ww-side reveal reveal-3" id="wwSide">
+        <div class="ww-panel" id="wwPanel" role="tabpanel" aria-live="polite">
+          <div class="ww-panel-body" id="wwPanelBody"></div>
+        </div>
+        <div class="ww-controls">
+          <button class="ww-arrow" id="wwPrev" type="button" aria-label="Previous industry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <div class="ww-progress" id="wwProgressTrack" aria-hidden="true"><span id="wwProgress"></span></div>
+          <button class="ww-arrow" id="wwNext" type="button" aria-label="Next industry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <div class="ww-list" id="wwList" role="tablist" aria-label="Industries"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -406,28 +425,68 @@
 </section>
 
 <!-- 11. TECH ECOSYSTEM -->
-<section class="stack-section" id="stack">
+<section class="stack-section feature-band" id="stack">
   <div class="wrap">
-    <div class="stack-grid">
-      <div class="stack-intro">
-        <div class="section-head left">
-          <span class="tag mono reveal">Under The Hood</span>
-          <h2 class="reveal reveal-1">A stack chosen for your product, not our habits</h2>
+    <div class="section-head">
+      <span class="tag mono reveal">Under The Hood</span>
+      <h2 class="reveal reveal-1">A stack chosen for your product, not our habits</h2>
+    </div>
+    <div class="uh" id="uhStage">
+      <svg class="uh-wires" id="uhWires" aria-hidden="true" focusable="false"></svg>
+      <span class="uh-track" aria-hidden="true"><span class="uh-track-run"></span></span>
+      <div class="uh-col uh-col--left">
+        <div class="uh-item" style="--i:0" data-name="Frontend">
+          <div class="uh-label" id="uhLabel0"><h3>Frontend</h3><div class="ptags"><span>React</span><span>Vue</span><span>Next.js</span><span>Angular</span><span>TypeScript</span><span>Tailwind CSS</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:0" aria-label="Frontend" aria-describedby="uhLabel0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m9.5 8-2 2 2 2M14.5 8l2 2-2 2"/></svg></button>
         </div>
-        <div class="stack-product reveal reveal-2">
-          <span class="stack-pulse" aria-hidden="true"></span>
-          <b>Your Product</b>
+        <div class="uh-item" style="--i:1" data-name="Backend">
+          <div class="uh-label" id="uhLabel1"><h3>Backend</h3><div class="ptags"><span>Node</span><span>Django</span><span>Go</span><span>Laravel</span><span>.NET</span><span>Spring Boot</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:1" aria-label="Backend" aria-describedby="uhLabel1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></button>
+        </div>
+        <div class="uh-item" style="--i:2" data-name="Cloud">
+          <div class="uh-label" id="uhLabel2"><h3>Cloud</h3><div class="ptags"><span>AWS</span><span>GCP</span><span>Azure</span><span>DigitalOcean</span><span>Vercel</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:2" aria-label="Cloud" aria-describedby="uhLabel2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></button>
+        </div>
+        <div class="uh-item" style="--i:3" data-name="Databases">
+          <div class="uh-label" id="uhLabel3"><h3>Databases</h3><div class="ptags"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>MySQL</span><span>Firebase</span><span>Elasticsearch</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:3" aria-label="Databases" aria-describedby="uhLabel3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></button>
         </div>
       </div>
-      <div class="stack-list stagger">
-        <div class="stack-row glass" style="--i:0"><h3>Frontend</h3><div class="ptags"><span>React</span><span>Vue</span><span>Next.js</span></div></div>
-        <div class="stack-row glass" style="--i:1"><h3>Backend</h3><div class="ptags"><span>Node</span><span>Django</span><span>Go</span></div></div>
-        <div class="stack-row glass" style="--i:2"><h3>Cloud</h3><div class="ptags"><span>AWS</span><span>GCP</span><span>Azure</span></div></div>
-        <div class="stack-row glass" style="--i:3"><h3>Databases</h3><div class="ptags"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span></div></div>
-        <div class="stack-row glass" style="--i:4"><h3>AI</h3><div class="ptags"><span>LLM integration</span><span>ML pipelines</span></div></div>
-        <div class="stack-row glass" style="--i:5"><h3>Mobile</h3><div class="ptags"><span>React Native</span><span>Swift</span><span>Kotlin</span></div></div>
-        <div class="stack-row glass" style="--i:6"><h3>DevOps</h3><div class="ptags"><span>CI/CD</span><span>containers</span><span>monitoring</span></div></div>
-        <div class="stack-row glass" style="--i:7"><h3>Automation</h3><div class="ptags"><span>Workflow engines</span><span>integrations</span></div></div>
+      <div class="uh-hub">
+        <span class="uh-ring r1" aria-hidden="true"></span>
+        <span class="uh-ring r2" aria-hidden="true"></span>
+        <span class="uh-ring r3" aria-hidden="true"></span>
+        <div class="uh-hub-core" id="uhHubCore">
+          <span class="uh-pulse" aria-hidden="true"></span>
+          <b>Your Product</b>
+          <span class="uh-hub-sub" id="uhHubSub"></span>
+        </div>
+      </div>
+      <div class="uh-col uh-col--right">
+        <div class="uh-item" style="--i:4" data-name="AI">
+          <div class="uh-label" id="uhLabel4"><h3>AI</h3><div class="ptags"><span>LLM integration</span><span>ML pipelines</span><span>RAG &amp; vector search</span><span>AI chatbots</span><span>Computer vision</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:4" aria-label="AI" aria-describedby="uhLabel4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></button>
+        </div>
+        <div class="uh-item" style="--i:5" data-name="Mobile">
+          <div class="uh-label" id="uhLabel5"><h3>Mobile</h3><div class="ptags"><span>React Native</span><span>Swift</span><span>Kotlin</span><span>Flutter</span><span>Expo</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:5" aria-label="Mobile" aria-describedby="uhLabel5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></button>
+        </div>
+        <div class="uh-item" style="--i:6" data-name="DevOps">
+          <div class="uh-label" id="uhLabel6"><h3>DevOps</h3><div class="ptags"><span>CI/CD</span><span>containers</span><span>monitoring</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:6" aria-label="DevOps" aria-describedby="uhLabel6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/></svg></button>
+        </div>
+        <div class="uh-item" style="--i:7" data-name="Automation">
+          <div class="uh-label" id="uhLabel7"><h3>Automation</h3><div class="ptags"><span>Workflow engines</span><span>integrations</span><span>n8n</span><span>Zapier</span><span>Power Automate</span></div></div>
+          <span class="uh-leader" aria-hidden="true"></span>
+          <button class="uh-node" type="button" style="--i:7" aria-label="Automation" aria-describedby="uhLabel7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="8" height="8" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></button>
+        </div>
       </div>
     </div>
   </div>
@@ -488,12 +547,6 @@
       <div class="foot-about">
         <a href="#top" class="brand"><span class="brand-mark"></span>SWAPPL</a>
         <p>A technology partnership studio. We build digital products, automate workflows, and extend engineering teams for businesses ready to move faster.</p>
-        <div class="foot-social">
-          <a href="https://www.linkedin.com/company/sa-intellect-solutions/">LinkedIn</a>
-          <a href="https://www.youtube.com/channel/UCOlSR2-2o_11BMUBFklJA8Q/featured">YouTube</a>
-          <a href="https://www.instagram.com/saintellect_solutions/">Instagram</a>
-          <a href="https://www.facebook.com/SAIntellectSolution/">Facebook</a>
-        </div>
       </div>
       <div class="foot-links">
         <div class="foot-col">
@@ -504,16 +557,19 @@
         </div>
         <div class="foot-col">
           <span class="mono">Contact</span>
-          <p>hello@SWAPPL.studio</p>
-          <p>+1 (555) 010-0192</p>
+          <p>info@swapplintellectai(dot)com</p>
+          <p>+91 93379 46996</p>
         </div>
         <div class="foot-news">
           <span class="mono">Stay In The Loop</span>
           <p style="font-size:14px;color:var(--mist);margin-top:0;">Occasional notes on what we're building.</p>
-          <form id="newsForm">
-            <input type="email" placeholder="you@company.com" required>
+          <form id="newsForm" novalidate>
+            <label for="newsEmail" class="sr-only">Email address</label>
+            <input id="newsEmail" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+            <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
             <button type="submit">Join</button>
           </form>
+          <div class="news-status" id="newsStatus" role="status" aria-live="polite"></div>
         </div>
       </div>
     </div>

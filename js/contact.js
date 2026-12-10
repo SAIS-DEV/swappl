@@ -2,6 +2,71 @@
   var ACCESS_KEY = 'dc82342d-2ff3-4103-89d3-1942f04e4b16';
   var ENDPOINT = 'https://api.web3forms.com/submit';
 
+  /* ---- "Stay In The Loop" newsletter signup ---- */
+  (function(){
+    var news = document.getElementById('newsForm');
+    if(!news) return;
+    var input = news.querySelector('input[type="email"]');
+    var trap = news.querySelector('input[name="botcheck"]');
+    var btn = news.querySelector('button[type="submit"]');
+    var status = document.getElementById('newsStatus');
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    function say(msg, kind){
+      status.textContent = msg;
+      status.className = 'news-status' + (kind ? ' is-' + kind : '');
+    }
+
+    // after a successful signup, typing a new address re-enables the button
+    input.addEventListener('input', function(){
+      if(btn.disabled && btn.textContent === 'Joined'){ btn.disabled = false; btn.textContent = 'Join'; say(''); }
+    });
+
+    news.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = input.value.trim();
+      if(!EMAIL_RE.test(email)){
+        say('Please enter a valid email address.', 'error');
+        input.setAttribute('aria-invalid', 'true');
+        input.focus();
+        return;
+      }
+      input.removeAttribute('aria-invalid');
+      if(trap && trap.checked) return; // bot filled the hidden field
+
+      btn.disabled = true;
+      btn.textContent = 'Joining…';
+      say('');
+
+      fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: ACCESS_KEY,
+          subject: 'New newsletter signup: ' + email,
+          from_name: 'SWAPPL Website',
+          email: email,
+          replyto: email,
+          message: email + ' asked to join the "Stay In The Loop" list.',
+          botcheck: ''
+        })
+      })
+      .then(function(res){ return res.json().then(function(data){ return { ok: res.ok, data: data }; }); })
+      .then(function(r){
+        if(!(r.ok && r.data.success)) throw new Error(r.data && r.data.message);
+        news.reset();
+        btn.textContent = 'Joined';
+        say("You're on the list. Thanks for joining!", 'ok');
+      })
+      .catch(function(err){
+        btn.disabled = false;
+        btn.textContent = 'Join';
+        say('Something went wrong. Please try again in a moment.', 'error');
+        if(err && err.message) console.error('newsletter:', err.message);
+      });
+    });
+  })();
+
   var form = document.getElementById('ctaForm');
   if(!form) return;
 
